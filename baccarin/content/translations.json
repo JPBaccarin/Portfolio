@@ -23,6 +23,18 @@
       "totalCount": "Total_Count",
       "items": [
         {
+          "slug": "nova-hub",
+          "title": "NovaHub",
+          "category": "Plataforma Operacional",
+          "image": "/Portfolio/images/projects/novahublogo.png"
+        },
+        {
+          "slug": "tracker-hub",
+          "title": "TrackerHub",
+          "category": "App Desktop · Rastreadores",
+          "image": "/Portfolio/images/projects/trackerhublogo.png"
+        },
+        {
           "slug": "automata-marketing",
           "title": "Automata Marketing",
           "category": "Site Institucional",
@@ -102,6 +114,18 @@
       "title": "Project Gallery",
       "totalCount": "Total_Count",
       "items": [
+        {
+          "slug": "nova-hub",
+          "title": "NovaHub",
+          "category": "Operational Platform",
+          "image": "/Portfolio/images/projects/novahublogo.png"
+        },
+        {
+          "slug": "tracker-hub",
+          "title": "TrackerHub",
+          "category": "Desktop App · Trackers",
+          "image": "/Portfolio/images/projects/trackerhublogo.png"
+        },
         {
           "slug": "automata-marketing",
           "title": "Automata Marketing",
