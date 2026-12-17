@@ -54,3 +54,5 @@ As a project developed within the **High School** context, the focus was to demo
 _Overseas represents the union between foreign language learning and a passion for software development, creating a useful tool for the school community and beyond._
 
 [Access the live project →](https://jpbaccarin.github.io/Overseas/)
+
+![Overseas - Homepage](/Portfolio/images/projects/overseasdemo.png)

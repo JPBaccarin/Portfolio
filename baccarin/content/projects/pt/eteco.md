@@ -55,3 +55,5 @@ O desenvolvimento do Eteco envolveu a superação de obstáculos técnicos signi
 _O Eteco não é apenas um site, é uma ponte entre a tecnologia e a preservação do meio ambiente, incentivando a comunidade a dar o primeiro passo para um futuro melhor hoje._
 
 [Saiba mais sobre o projeto →](https://eteco-phi.vercel.app/)
+
+![Eteco - Página inicial](/Portfolio/images/projects/etecodemo.png)

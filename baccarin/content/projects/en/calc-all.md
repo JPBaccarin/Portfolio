@@ -54,3 +54,5 @@ As an initial milestone in my academic and professional career, CalcAll presente
 _CalcAll represents the beginning of a journey focused on creating technologies that positively impact education and people's lives._
 
 [Access the live project →](https://jpbaccarin.github.io/CalcAll/)
+
+![CalcAll - Main physics articles](/Portfolio/images/projects/calcalldemo.png)

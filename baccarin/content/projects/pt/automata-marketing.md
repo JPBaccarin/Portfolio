@@ -46,3 +46,5 @@ Como responsável pelo **UI/UX e Desenvolvimento**, o objetivo principal foi ent
 ### Demonstração do Projeto
 
 _Para uma melhor visualização, você pode acessar o [Live Demo](https://automatamarketing.com/)_
+
+![Automata Marketing - Página inicial](/Portfolio/images/projects/automatademo.png)

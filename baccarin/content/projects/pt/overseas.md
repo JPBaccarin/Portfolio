@@ -54,3 +54,5 @@ Como um projeto desenvolvido no contexto do **Ensino Médio**, o foco foi demons
 _O Overseas representa a união entre o aprendizado da língua estrangeira e a paixão pelo desenvolvimento de software, criando uma ferramenta útil para a comunidade escolar e além._
 
 [Acesse o projeto ao vivo →](https://jpbaccarin.github.io/Overseas/)
+
+![Overseas - Página inicial](/Portfolio/images/projects/overseasdemo.png)

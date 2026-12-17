@@ -1,7 +1,7 @@
 ---
 title: "LearnSpace"
 category: "EdTech com IA"
-date: "2022 - 2024"
+date: "2022 - 2024 (TCC) · Atualizado em 2026"
 image: "/Portfolio/images/projects/learnspacelogo.png"
 tech:
   [
@@ -18,8 +18,15 @@ tech:
     "Shadcn UI",
     "Framer Motion",
     "TypeScript",
+    "Tauri v2",
+    "Rust",
+    "SQLite (FTS5)",
+    "React",
+    "Vite",
+    "Excalidraw",
+    "KaTeX",
   ]
-description: "Plataforma educacional com IA generativa para aprendizado personalizado."
+description: "Plataforma educacional com IA generativa para aprendizado personalizado — TCC de 2024, refeito em 2026 como aplicativo desktop em Tauri/Rust focado no vestibular UNIVESP."
 ---
 
 > **Líder de Projeto & Desenvolvedor Full-stack**
@@ -61,6 +68,30 @@ Como **Líder de Projeto**, gerenciei uma equipe de 5 pessoas, sendo responsáve
 
 ---
 
+---
+
+### 🔄 Atualização 2026 — Reescrita como aplicativo desktop
+
+Em **2026**, o LearnSpace foi refeito do zero como **aplicativo desktop nativo (Tauri v2 + Rust)**, mantendo a proposta pedagógica original do TCC — estudo personalizado com revisões espaçadas, questões e redação — mas agora focado na preparação para o **vestibular UNIVESP 2026**:
+
+- **Banco local SQLite com FTS5:** busca textual instantânea no acervo de questões, sem depender de servidor — a semente já traz a prova UNIVESP 2026 (56 questões em 8 matérias, tópicos mapeados e recortes das figuras).
+- **Extrator de PDFs em Rust:** leitura de cadernos de prova em duas colunas (Vunesp/ENEM), extração do gabarito oficial e recorte automático das imagens das questões.
+- **Planejador inteligente:** cronograma por lacunas diagnosticadas no simulado, reagendamento suave da semana e repetição espaçada no método Piazzi (revisões D+1, D+7 e D+30) — sem punições por dia perdido.
+- **Simulado oficial:** prova completa de 5 horas com cronômetro regressivo, auto-save transacional, gabarito oculto até a finalização e devolutiva analítica que recalibra o plano.
+- **Sala de estudo:** lousa infinita com Excalidraw, fórmulas com KaTeX, videoaulas sugeridas por tópico e elaboração ativa passo a passo.
+- **Redação e tutor local:** folha de redação em pauta de 33 linhas (temas UNIVESP 2022–2026) com avaliação por critérios oficiais e trava de confirmação do estudante, além do tutor socrático contextual — tudo rodando localmente, sem custo de API.
+- **Design & testes:** direção de arte Swiss/Washi com **50 paletas de estudo** configuráveis e suíte de testes E2E + integração em Rust (163 verificações).
+
+![LearnSpace 2026 - Cronograma de estudos com repetição espaçada](/Portfolio/images/projects/learnspacedemo1.png)
+
+![LearnSpace 2026 - Sala de estudo e caderno digital](/Portfolio/images/projects/learnspacedemo2.png)
+
+![LearnSpace 2026 - Simulado oficial UNIVESP](/Portfolio/images/projects/learnspacedemo3.png)
+
+![LearnSpace 2026 - Folha de redação](/Portfolio/images/projects/learnspacedemo4.png)
+
+---
+
 ### 📺 Demonstração do Projeto
 
-_Para uma melhor visualização, você pode acessar o [Repositório no GitHub](https://github.com/JPBaccarin) ou testar o [Live Demo](#)._
+_Para uma melhor visualização, você pode acessar o [Repositório no GitHub](https://github.com/JPBaccarin) ou testar o [Live Demo (interface 2026)](/Portfolio/learnspace/). No demo web, apenas a interface roda no GitHub Pages — banco local, importação de PDF e simulado completo funcionam no aplicativo desktop._

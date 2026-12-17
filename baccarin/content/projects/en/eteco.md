@@ -55,3 +55,5 @@ The development of Eteco involved overcoming significant technical obstacles, co
 _Eteco is not just a website; it is a bridge between technology and environmental preservation, encouraging the community to take the first step towards a better future today._
 
 [Learn more about the project →](https://eteco-phi.vercel.app/)
+
+![Eteco - Homepage](/Portfolio/images/projects/etecodemo.png)
