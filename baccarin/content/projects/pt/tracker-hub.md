@@ -54,4 +54,6 @@ O **TrackerHub** é um aplicativo desktop em Rust + Tauri para configurar rastre
 
 ### 📺 Demonstração do Projeto
 
+![TrackerHub - Interface de configuração e envio em lote](/Portfolio/images/projects/trackerhubdemo.png)
+
 _Aplicativo desktop Windows. Código-fonte disponível no [GitHub](https://github.com/JPBaccarin/TrackerHub)._

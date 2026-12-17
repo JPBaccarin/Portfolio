@@ -54,3 +54,5 @@ Como um marco inicial na minha carreira acadêmica e profissional, o CalcAll apr
 _O CalcAll representa o início de uma jornada voltada para a criação de tecnologias que impactam positivamente a educação e a vida das pessoas._
 
 [Acesse o projeto ao vivo →](https://jpbaccarin.github.io/CalcAll/)
+
+![CalcAll - Principais artigos de física](/Portfolio/images/projects/calcalldemo.png)

@@ -46,3 +46,5 @@ As the person responsible for **UI/UX and Development**, the main goal was to de
 ### Project Demo
 
 _For a better view, you can access the [Live Demo](https://automatamarketing.com/)_
+
+![Automata Marketing - Homepage](/Portfolio/images/projects/automatademo.png)

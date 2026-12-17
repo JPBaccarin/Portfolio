@@ -54,4 +54,6 @@ description: "Multi-tracker desktop configurator for Jimi VL03, Suntech and G109
 
 ### 📺 Project Demo
 
+![TrackerHub - Configuration and batch deployment interface](/Portfolio/images/projects/trackerhubdemo.png)
+
 _Windows desktop application. Source code available on [GitHub](https://github.com/JPBaccarin/TrackerHub)._
